@@ -9,7 +9,7 @@ import (
 
 	"gonum.org/v1/gonum/stat"
 
-	"CognitoMetrics/internal/analyzer/types"
+	"github.com/Opivern/EduInsight/internal/analyzer/types"
 )
 
 // Round 将 float64 四舍五入到指定的精度。

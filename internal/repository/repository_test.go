@@ -5,7 +5,7 @@ import (
 	"strings"
 	"testing"
 
-	"CognitoMetrics/internal/schemas"
+	"github.com/Opivern/EduInsight/internal/schemas"
 )
 
 func newTestRepository(t *testing.T) *Repository {

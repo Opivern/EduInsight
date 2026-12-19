@@ -2,8 +2,8 @@
 package handlers
 
 import (
-	"CognitoMetrics/internal/repository"
-	"CognitoMetrics/internal/schemas"
+	"github.com/Opivern/EduInsight/internal/repository"
+	"github.com/Opivern/EduInsight/internal/schemas"
 	"errors"
 	"fmt"
 	"net/http"

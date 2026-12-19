@@ -2,20 +2,20 @@
 package main
 
 import (
-	"CognitoMetrics/internal/api"
-	"CognitoMetrics/internal/repository"
-	"CognitoMetrics/internal/services"
+	"github.com/Opivern/EduInsight/internal/api"
+	"github.com/Opivern/EduInsight/internal/repository"
+	"github.com/Opivern/EduInsight/internal/services"
 	"log"
 	"os" // 引入os包用于读取环境变量
 )
 
 func main() {
-	log.Println("正在启动 CognitoMetrics 服务...")
+	log.Println("正在启动 EduInsight 服务...")
 
 	// 1. 初始化数据库仓库 (Repository)
 	dbPath := os.Getenv("DATABASE_PATH")
 	if dbPath == "" {
-		dbPath = "cognitometrics.db" // 默认值
+		dbPath = "eduinsight.db" // 默认值
 	}
 	repo, err := repository.New(dbPath)
 	if err != nil {

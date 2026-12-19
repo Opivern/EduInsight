@@ -2,8 +2,8 @@
 package services
 
 import (
-	"CognitoMetrics/internal/analyzer"
-	"CognitoMetrics/internal/repository"
+	"github.com/Opivern/EduInsight/internal/analyzer"
+	"github.com/Opivern/EduInsight/internal/repository"
 	"fmt"
 	"log"
 )

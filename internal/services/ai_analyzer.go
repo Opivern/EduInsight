@@ -2,7 +2,7 @@
 package services
 
 import (
-	"CognitoMetrics/internal/repository"
+	"github.com/Opivern/EduInsight/internal/repository"
 	"encoding/json"
 	"fmt"
 	"sync"

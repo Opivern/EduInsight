@@ -92,3 +92,45 @@
 ## 5\. 许可证
 
 本项目采用 [Apache License 2.0](https://opensource.org/licenses/Apache-2.0) 许可协议。
+
+---
+
+## 6. 本地开发与运行
+
+### 后端（Go）
+
+要求 Go 1.25 及以上：
+
+```bash
+go run ./cmd/eduinsight-api
+```
+
+默认监听 `http://localhost:8000`，数据库默认为当前目录下的 `eduinsight.db`。可通过环境变量配置：
+
+| 环境变量 | 说明 | 默认值 |
+|---|---|---|
+| `HTTP_PORT` | 后端监听端口 | `8000` |
+| `DATABASE_PATH` | SQLite 数据库路径 | `eduinsight.db` |
+| `DEEPSEEK_API_KEY` | AI 分析服务密钥（可选） | 空 |
+| `DEEPSEEK_BASE_URL` | AI 分析服务地址 | `https://api.deepseek.com` |
+| `DEEPSEEK_MODEL` | AI 分析模型 | `deepseek-chat` |
+
+### 前端（Vue 3 + Vite）
+
+要求 Node.js 22 及以上：
+
+```bash
+cd frontend
+npm ci
+npm run dev
+```
+
+生产构建：
+
+```bash
+npm run build
+```
+
+---
+
+返回 [Opivern 项目索引](https://github.com/Opivern/Index)

@@ -2,12 +2,12 @@
 package handlers
 
 import (
-	"CognitoMetrics/internal/analyzer/types"
-	"CognitoMetrics/internal/charts"
-	"CognitoMetrics/internal/models"
-	"CognitoMetrics/internal/repository"
-	"CognitoMetrics/internal/schemas"
-	"CognitoMetrics/internal/services"
+	"github.com/Opivern/EduInsight/internal/analyzer/types"
+	"github.com/Opivern/EduInsight/internal/charts"
+	"github.com/Opivern/EduInsight/internal/models"
+	"github.com/Opivern/EduInsight/internal/repository"
+	"github.com/Opivern/EduInsight/internal/schemas"
+	"github.com/Opivern/EduInsight/internal/services"
 	"encoding/json"
 	"errors"
 	"fmt"

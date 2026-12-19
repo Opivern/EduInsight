@@ -2,9 +2,9 @@
 package api
 
 import (
-	"CognitoMetrics/internal/api/handlers"
-	"CognitoMetrics/internal/repository"
-	"CognitoMetrics/internal/services"
+	"github.com/Opivern/EduInsight/internal/api/handlers"
+	"github.com/Opivern/EduInsight/internal/repository"
+	"github.com/Opivern/EduInsight/internal/services"
 	"net/http"
 	"time"
 

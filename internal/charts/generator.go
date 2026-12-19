@@ -8,7 +8,7 @@ import (
 	"strconv"
 	"strings"
 
-	"CognitoMetrics/internal/analyzer/types"
+	"github.com/Opivern/EduInsight/internal/analyzer/types"
 )
 
 // GenerateChartData 将详细报告数据二次处理，转换为适合前端图表库使用的格式

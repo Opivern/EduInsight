@@ -1,9 +1,9 @@
 package analyzer
 
 import (
-	"CognitoMetrics/internal/analyzer/processor"
-	"CognitoMetrics/internal/analyzer/types"
-	"CognitoMetrics/internal/repository"
+	"github.com/Opivern/EduInsight/internal/analyzer/processor"
+	"github.com/Opivern/EduInsight/internal/analyzer/types"
+	"github.com/Opivern/EduInsight/internal/repository"
 	"fmt"
 	"sort"
 	"sync"

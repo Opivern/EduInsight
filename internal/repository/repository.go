@@ -2,9 +2,9 @@
 package repository
 
 import (
-	"CognitoMetrics/internal/analyzer/types"
-	"CognitoMetrics/internal/models"
-	"CognitoMetrics/internal/schemas"
+	"github.com/Opivern/EduInsight/internal/analyzer/types"
+	"github.com/Opivern/EduInsight/internal/models"
+	"github.com/Opivern/EduInsight/internal/schemas"
 	"encoding/json"
 	"errors"
 	"fmt"

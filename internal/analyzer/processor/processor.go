@@ -2,8 +2,8 @@
 package processor
 
 import (
-	"CognitoMetrics/internal/analyzer/stats"
-	"CognitoMetrics/internal/analyzer/types"
+	"github.com/Opivern/EduInsight/internal/analyzer/stats"
+	"github.com/Opivern/EduInsight/internal/analyzer/types"
 	"sort"
 
 	"gonum.org/v1/gonum/stat"

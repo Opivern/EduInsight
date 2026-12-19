@@ -1,4 +1,4 @@
-module CognitoMetrics
+module github.com/Opivern/EduInsight
 
 go 1.25.4
 

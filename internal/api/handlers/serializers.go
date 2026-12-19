@@ -1,8 +1,8 @@
 package handlers
 
 import (
-	"CognitoMetrics/internal/models"
-	"CognitoMetrics/internal/schemas"
+	"github.com/Opivern/EduInsight/internal/models"
+	"github.com/Opivern/EduInsight/internal/schemas"
 )
 
 func toGradeSchema(grade *models.Grade) schemas.GradeSchema {
